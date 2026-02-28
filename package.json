@@ -1,0 +1,13 @@
+{
+	"name": "hide-by-date",
+	"version": "1.0.0",
+	"description": "A tiny vanilla JavaScript web component that removes its slotted/light-DOM content when the current time is greater than a provided UTC timestamp.",
+	"license": "Unlicense",
+	"author": "Nick Marsceau",
+	"type": "module",
+	"main": "index.html",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "npx http-server . -p 8080"
+	}
+}

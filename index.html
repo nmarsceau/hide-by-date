@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>hide-by-date demo</title>
+		<script type="module" src="./hide-by-date.js"></script>
+	</head>
+	<body>
+		<h1>hide-by-date demo</h1>
+
+		<p>
+			This text is always visible.
+		</p>
+
+		<hide-by-date timestamp="2099-01-01T00:00:00Z">
+			<p>This content is visible until 2099-01-01T00:00:00Z.</p>
+		</hide-by-date>
+
+		<hide-by-date timestamp="2000-01-01T00:00:00Z">
+			<p>This content is already expired and will be removed when JavaScript runs.</p>
+		</hide-by-date>
+
+		<noscript>
+			<p>JavaScript is disabled, so all hide-by-date content remains visible.</p>
+		</noscript>
+	</body>
+</html>
+
